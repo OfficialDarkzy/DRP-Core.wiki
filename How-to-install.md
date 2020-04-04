@@ -1,6 +1,6 @@
 ## Main DRP-Core Installation
 
-Have a standard working FXServer, with the latest **cfx-server-data** and server **artifacts **
+Have a standard working FXServer, with the latest **cfx-server-data** and server **artifacts**
 
 Down the DRP_Core and install it based on the below information and install DRP_ID from my Github also, but these are just drag and drop resources that need an SQL import
 
