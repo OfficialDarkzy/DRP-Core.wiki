@@ -2,7 +2,7 @@
 
 Have a standard working FXServer, with the latest **cfx-server-data** and server **artifacts**
 
-Down the DRP_Core and install it based on the below information and install DRP_ID from my Github also, but these are just drag and drop resources that need an SQL import
+Download the DRP_Core framework and install it based on the below information and install DRP_ID from my Github also, but these are just drag and drop resources that need an SQL import
 
 In your resource folder you have from making an FXServer please put drp_core in the main resource folder
 
