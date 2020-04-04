@@ -4,7 +4,7 @@ Have a standard working FXServer!!
 
 Download the framework folder from the GitHub, which you are most likely reading this on! - Then you will see numbered folders, please follow it accordingly.
 
-    In your resource folder you have from making an FXServer please put drp_core in the main resource folder.
+In your resource folder you have from making an FXServer please put drp_core in the main resource folder
 
  Open your resources folder, go to [gamemodes] then [maps] open "fivem-map-skater" go into fxmanifest then change ```resource_type 'map' { gameTypes = { ['basic_gamemode'] = true } }``` to ```resource_type 'map' { gameTypes = { ['drp_core'] = true } }```
 
