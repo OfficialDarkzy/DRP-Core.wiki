@@ -3,12 +3,13 @@
 Welcome to the official documentation for **DRP Framework**.
 
 > DRP-Core: [https://github.com/OfficialDarkzy/DRP-Core](https://github.com/OfficialDarkzy/DRP-Core)
+
 > DRP-Addons: [https://github.com/OfficialDarkzy/DRP-ID](https://github.com/OfficialDarkzy/DRP-ID)
 
 ## About
 
 First many thanks for being curious about this framework and on your download. This whole framework is made with love and could not be possible with the help of many.
-The whole idea came from Darkzy, with the purpose of replacing the ESX-framework (ES_extended) for FiveM server.
+The whole idea came from Darkzy, to replace the ESX-framework (ES_extended) for FiveM server.
 
 **DRP** is a roleplay aimed framework for **[FiveM](https://fivem.net/)**. It features many resources to help people o build roleplay server such as:
 
@@ -29,4 +30,5 @@ The whole idea came from Darkzy, with the purpose of replacing the ESX-framework
 ## Discord
 
 The DRP Framework possesses its very own **Discord server** (guild), feel free to join and ask for advice or support: [https://discord.gg/QTuvsPd](https://discord.gg/QTuvsPd)
-The whole server is **English based**, so keep in mind to not post your issue in proper **English**. Thanks for your comprehension.
+
+The whole server is **English based**, so keep in mind to post your issue in proper **English**. Thanks for your comprehension.
