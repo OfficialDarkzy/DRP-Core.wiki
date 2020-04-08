@@ -9,7 +9,7 @@ Welcome to the official documentation for **DRP Framework**.
 ## About
 
 First many thanks for being curious about this framework and on your download. This whole framework is made with love and could not be possible with the help of many.
-The whole idea came from Darkzy, to replace the ESX-framework (ES_extended) for FiveM server.
+The whole idea came from Darkzy, to replace the lack of unique frameworks for any FiveM server.
 
 **DRP** is a roleplay aimed framework for **[FiveM](https://fivem.net/)**. It features many resources to help people o build roleplay server such as:
 
