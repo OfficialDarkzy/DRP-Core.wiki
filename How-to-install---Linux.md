@@ -85,6 +85,7 @@ Restart XAMPP:
 `sudo /opt/lampp/lampp restart`
 
 **Change default security settings ~ RECOMMENDED**
+
 By typing the following inside the console it will help you create a password for the current MySQL connection. Do not forget to write them done.
 
 `sudo /opt/lampp/lampp security`
@@ -103,11 +104,13 @@ LTS:
     curl -sL https://deb.nodesource.com/setup_12.x | sudo bash -
 
 **Install the package**
+
 NPM should be installed at the same time:
 
 `sudo apt-get install nodejs`
 
 **Check the version**
+
 You should have an output like: `vXX.XX.XX`
 
     nod -v
@@ -149,6 +152,7 @@ Manually
 - Open your resource folder, go to [gamemodes] then [maps] open "fivem-map-skater" go into fxmanifest then change `resource_type 'map' { gameTypes = { ['basic_gamemode'] = true } }` to `resource_type 'map' { gameTypes = { ['drp_core'] = true } }`
 - Import the **core.sql** to your database, either by using the import function from PHPmyAdmin or any other Database Tool of your choice.
 - Change your **server.cfg** accordingly with all the resources you added in the previous step and comment the `ensure fivem` line. It should look like this:
+
 ![server.cgf](https://i.ibb.co/vBnqvkR/ressource-cfg1.png)
 
 **2. Install DRP-ID scripts**
@@ -174,6 +178,7 @@ Manually
 
 - Import all the table from the different resources (the **.sql** files) to your database, either by using the import function from PHPmyAdmin or any other Database Tool of your choice.
 - Change your **server.cfg** accordingly with all the resources you added in the previous step. It should now look like this:
+
 ![server.cgf](https://i.ibb.co/VwpgJyc/resource-cfg2.png)
 
 **3. DatabaseAPI and externalSQL configuration**
