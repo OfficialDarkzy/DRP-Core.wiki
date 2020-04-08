@@ -30,12 +30,14 @@ Go to your download folder, and launch the xampp installer. During the installat
 Do not forget to clear the Learn more about Bitnami for XAMPP option
 
 **Start and Configure XAMPP**
+
 Normally the **Control Panel** should have pop in front of you, in the **Modules section**, you will find all the web services available. You can start each service by clicking the Start button.
 After launching the services, you should be able to access the XAMPP dashboard via the following link (if using a VPS just change the **localhost** with whatever is your IP address):
 
 > http://localhost/dashboard
 
 **/!\ Important if you are using a VPS**
+
 If your server is on a VPS and you try to access the **PHPmyAdmin**, a webpage should appear and tell you that you cannot access the server because it is only available on the **Localhost**, you can easily fix that:
 Go to the following folder C:\xampp\apache\conf\extra and open the file http-xampp.conf. There change the following:
 
@@ -60,6 +62,7 @@ With:
     Restart XAMPP.
 
 **Change default security settings ~ RECOMMENDED**
+
 Configure it with the "XAMPP Shell" (command prompt). Open the shell from the XAMPP control pane and execute this command:
 
 `mysqladmin.exe -u root password YOURNEWPASSWORD``
@@ -96,6 +99,7 @@ Manually
 - Open your resource folder, go to [gamemodes] then [maps] open "fivem-map-skater" go into fxmanifest then change `resource_type 'map' { gameTypes = { ['basic_gamemode'] = true } }` to `resource_type 'map' { gameTypes = { ['drp_core'] = true } }`
 - Import the **core.sql** to your database, either by using the import function from PHPmyAdmin or any other Database Tool of your choice.
 - Change your **server.cfg** accordingly with all the resources you added in the previous step and comment the `ensure fivem` line. It should look like this:
+
 ![server.cgf](https://i.ibb.co/vBnqvkR/ressource-cfg1.png)
 
 **2. Install DRP-ID scripts**
@@ -121,6 +125,7 @@ Manually
 
 - Import all the table from the different resources (the **.sql** files) to your database, either by using the import function from PHPmyAdmin or any other Database Tool of your choice.
 - Change your **server.cfg** accordingly with all the resources you added in the previous step. It should now look like this:
+
 ![server.cgf](https://i.ibb.co/VwpgJyc/resource-cfg2.png)
 
 **3. DatabaseAPI and externalSQL configuration**
