@@ -2,14 +2,14 @@
 
 If you cannot find an answer from one of your issue there, your question was probably already answer on the official Discord, you can join it there: [https://discord.gg/QTuvsPd](https://discord.gg/QTuvsPd)
 
-### Content
+## Content
 
-- What is DRP-Framework?
-- What makes this framework different?
-- Does this work with ESX?
-- Do I need to change to 3306 the port inside externalSQL/DatabaseAPI to connect to MySQL?
-- When is DRP_WhateverTheScript coming???????
-- Can I make a resource for the DRP framework?
+- [What is DRP-Framework?](https://github.com/OfficialDarkzy/DRP-Core/wiki/FAQ#what-is-drp-framework)
+- [What makes this framework different?](https://github.com/OfficialDarkzy/DRP-Core/wiki/FAQ#what-makes-this-framework-different)
+- [Does this work with ESX?](https://github.com/OfficialDarkzy/DRP-Core/wiki/FAQ#does-this-work-with-esx)
+- [Do I need to change to 3306 the port inside externalSQL/DatabaseAPI to connect to MySQL?](https://github.com/OfficialDarkzy/DRP-Core/wiki/FAQ#do-i-need-to-change-to-3306-the-port-inside-externalsqldatabaseapi-to-connect-to-mysql)
+- [When is DRP_WhateverTheScript coming???????](https://github.com/OfficialDarkzy/DRP-Core/wiki/FAQ#when-is-drp_whateverthescript-coming)
+- [Can I make a resource for the DRP framework?](https://github.com/OfficialDarkzy/DRP-Core/wiki/FAQ#can-i-make-a-resource-for-the-drp-framework)
 
 ### What is DRP-Framework?
 
@@ -37,3 +37,7 @@ No, nein, niet, nada! Definitely no, the port inside the two config files is for
 ### When is DRP_WhateverTheScript coming???????
 
 When it is ready for actions, the team behind DRP is not bonded by any schedule and make sure everything is working fine when they release a new resource. So you need to understand that this process is taking time.
+
+### Can I make a resource for the DRP framework?
+
+Sure, and we will love to see it! You can DM Darkzy with what you created so we can put it under #drp-community-releases
