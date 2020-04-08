@@ -2,14 +2,14 @@
 
 If you cannot find an answer from one of your issue there, your question was probably already answer on the official Discord, you can join it there: [https://discord.gg/QTuvsPd](https://discord.gg/QTuvsPd)
 
-### Content
+## Content
 
-- Connection Failed: Couldn't load resource DatabaseAPI. :(
-- My character is not created when I press create
-- I have a "No such export DBAsyncQuery in resource externalSQL" error
-- I have a "strfnd" error
-- I get errors in my console for dependencies
-- I get lots of errors for "character" in my console
+- [Connection Failed: Couldn't load resource DatabaseAPI. :(](https://github.com/OfficialDarkzy/DRP-Core/wiki/Help-and-Support#connection-failed-couldnt-load-resource-databaseapi-)
+- [My character is not created when I press create](https://github.com/OfficialDarkzy/DRP-Core/wiki/Help-and-Support#connection-failed-couldnt-load-resource-databaseapi-)
+- [I have a "No such export DBAsyncQuery in resource externalSQL" error](https://github.com/OfficialDarkzy/DRP-Core/wiki/Help-and-Support#i-have-a-no-such-export-dbasyncquery-in-resource-externalsql-error)
+- [I have a "strfnd" error](https://github.com/OfficialDarkzy/DRP-Core/wiki/Help-and-Support#i-have-a-strfnd-error)
+- [I get errors in my console for dependencies](https://github.com/OfficialDarkzy/DRP-Core/wiki/Help-and-Support#i-get-errors-in-my-console-for-dependencies)
+- [I get lots of errors for "character" in my console](https://github.com/OfficialDarkzy/DRP-Core/wiki/Help-and-Support#i-get-lots-of-errors-for-character-in-my-console)
 
 ### Connection Failed: Couldn't load resource DatabaseAPI. :(
 
