@@ -9,7 +9,7 @@ Welcome to the official documentation for **DRP Framework**.
 ## About
 
 First many thanks for being curious about this framework and on your download. This whole framework is made with love and could not be possible with the help of many.
-The whole idea came from Darkzy, to replace the lack of unique frameworks for any FiveM server.
+The whole idea came from Darkzy, to replace the current FiveM frameworks (possibly :)
 
 **DRP** is a roleplay aimed framework for **[FiveM](https://fivem.net/)**. It features many resources to help people o build roleplay server such as:
 
@@ -22,10 +22,11 @@ The whole idea came from Darkzy, to replace the lack of unique frameworks for an
 
 ## Content
 
-- How to Install - Linux-based
-- How to Install - Windows-based
-- Help and Support
-- FAQ
+- [Commands](https://github.com/OfficialDarkzy/DRP-Core/wiki/Commands)
+- [FAQ](https://github.com/OfficialDarkzy/DRP-Core/wiki/FAQ)
+- [Help and Support](https://github.com/OfficialDarkzy/DRP-Core/wiki/Help-and-Support)
+- [How to Install - Linux-based](https://github.com/OfficialDarkzy/DRP-Core/wiki/How-to-install---Linux)
+- [How to Install - Windows-based](https://github.com/OfficialDarkzy/DRP-Core/wiki/How-to-install---Windows)
 
 ## Discord
 
