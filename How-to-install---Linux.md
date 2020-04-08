@@ -4,12 +4,12 @@ This document should help you install the whole DRP-Framework inside a Linux-bas
 
 ## Content
 
-- Prerequisites
+- [Prerequisites](https://github.com/OfficialDarkzy/DRP-Core/wiki/How-to-install---Linux#prerequisites)
     - Update your server
     - Install XAMPP
     - Install Node.js and NPM
     - Install Screen
-- Install DRP-Framework
+- [Install DRP-Framework](https://github.com/OfficialDarkzy/DRP-Core/wiki/How-to-install---Linux#install-drp-framework)
     - Install DRP-Core scripts
     - Install DRP-ID scripts
     - DatabaseAPI and externalSQL configuration
