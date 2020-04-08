@@ -4,9 +4,9 @@ This document should help you install the whole DRP-Framework inside a Windows-b
 
 ## Content
 
-- Prerequisites
+- [Prerequisites](https://github.com/OfficialDarkzy/DRP-Core/wiki/How-to-install---Windows#prerequisites)
     - Install XAMPP
-- Install DRP-Framework
+- [Install DRP-Framework](https://github.com/OfficialDarkzy/DRP-Core/wiki/How-to-install---Windows#install-drp-framework)
     - Install DRP-Core scripts
     - Install DRP-ID scripts
     - DatabaseAPI and externalSQL configuration
@@ -65,7 +65,7 @@ With:
 
 Configure it with the "XAMPP Shell" (command prompt). Open the shell from the XAMPP control pane and execute this command:
 
-`mysqladmin.exe -u root password YOURNEWPASSWORD``
+`mysqladmin.exe -u root password YOURNEWPASSWORD`
 
 **Full FAQ for XAMPP**
 
