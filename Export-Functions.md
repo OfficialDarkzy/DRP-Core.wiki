@@ -1,0 +1,261 @@
+
+# Exports Functions
+
+Folowing you will find all the exported functions, and their description, that are currently in use inside the DRP-Framework. For better looking they are in alphabetical order by DRP-scripts.
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| Where the function is | Argument(s) it needs | If server or client sided | Brief description about the function |
+
+## Contents
+
+- [externalSQL](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#externalsql)
+	- AsyncQUery
+	- AsyncQueryCallback
+- [drp_core](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_core)
+	- DoesRankHavePerms
+	- drawText
+	- DrawText3Ds
+	- GetPlayerData
+- [drp_death](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_death)
+	- isPedDead
+- [drp_id](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_id)
+	- GetCharacterData
+	- GetCharacterName
+	- SpawnedInAndLoaded
+- [drp_jobcore](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_jobcore)
+	-	DoesJobExist
+	-	GetPlayerJob
+	-	SetPlayerJob
+- [drp_LegacyFuel](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_legacyfuel)
+	- GetFuel
+	- SetFuel
+- [drp_progressBars](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_progressbars)
+	- startUI
+
+## externalSQL
+
+### AsyncQuery
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| externalsql | [queryData] | server | Perform a specific query with the [queryData] |
+
+**example**: 
+```lua
+exports["externalsql"]:AsyncQuery({
+	query = "UPDATE `users` SET `name`=:name WHERE `id` = :id",
+	data = { id = 1, name = "John Doe" }
+}, function(characters)
+	*a function*
+end)
+```
+
+### AsyncQueryCallback
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| externalsql | [queryData] [callback] | server | Perform a specific query with the [queryData] and release a useable [callback] |
+
+**example**: 
+```lua
+exports["externalsql"]:AsyncQueryCallback({
+	query = "SELECT * FROM `characters` WHERE `playerid` = :playerid",
+	data = { playerid = 1 }
+}, function(characters)
+	*a function*
+end)
+```
+
+## drp_core
+
+### DoesRankHavePerms
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_core | [rank] [perm] | server | Return a boolean value stating if the [rank] have the required [perm] |
+
+> [perm] are configured inside the config.lua file in drp_core folder
+
+**example**: 
+```lua
+local player =  GetPlayerData(source)
+if exports['drp_core']:DoesRankHavePerms(player.rank, perm) then
+	*do something*
+end
+```
+
+### drawText
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_core | [text] [x] [y] | client | Show a [text] on a specific location [x, y] on the screen |
+
+**example**: 
+```lua
+exports['drp_core']:drawText("This is a message", 0, 0)
+```
+
+### DrawText3Ds
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_core | [x] [y] [z] [text] | client | Draw a 3D [text] on a specific location [x, y, z] |
+
+**example**: 
+```lua
+local coords =  GetEntityCoords(GetPlayerPed(pid), false)
+exports['drp_core']:DrawText3Ds(coords['x'], coords['y'], coords['z'] + 0.5, "This is a message")
+```
+
+### GetPlayerData
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_core | [id] | server | Return the full player [id] data |
+
+**example**: 
+```lua
+local player = exports['drp_core']:GetPlayerData(source)
+TriggerClientEvent("chatMessage", source, tostring("^2Your Permission Rank is: ^1"..player.rank))
+```
+
+## drp_death
+
+### isPedDead
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_death | none | client | Return a boolean value, showing if the player is dead or not |
+
+**example**: 
+```lua
+if not exports['drp_death']:isPedDead() then
+	*do something*
+end
+```
+
+## drp_id
+
+### GetCharacterData
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_id | [id] | server | Return the full character [id] data |
+
+**example**: 
+```lua
+local character = exports["drp_id"]:GetCharacterData(source)
+TriggerClientEvent("chatMessage", source, tostring("^2Your Character ID is: ^1"..character.charid))
+```
+
+### GetCharacterName
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_id | [id] | server | Return the character [id] name |
+
+**example**: 
+```lua
+local name = exports["drp_id"]:GetCharacterName(source)
+TriggerClientEvent("chatMessage", source, tostring("^2Your Character name is: ^1"..name))
+```
+
+### SpawnedInAndLoaded
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_id | none | client | Return a boolean value stating if the character is already spawned or not |
+
+**example**: 
+```lua
+if exports['drp_id']:SpawnedInAndLoaded() then
+	*do something*
+end
+```
+
+## drp_jobcore
+
+### DoesJobExist
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_jobcore | [job] | server | Return a boolean statting if the [job] exists or not |
+
+> Jobs are set inside the config.lua file in the drp_jobcore folder
+
+**example**: 
+```lua
+if exports['drp_jobcore']:DoesJobExist("UNEMPLOYED") then
+	*do something*
+end
+```
+
+### GetPlayerJob
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_jobcore | [player] | server | Get the [player] job |
+
+**example**: 
+```lua
+local job = exports['drp_jobcore']:GetPlayerJob(source)
+TriggerClientEvent("chatMessage", source, tostring("^2Your current Job is: ^1"..job.jobLabel))
+```
+
+### SetPlayerJob
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_jobcore | [player] [job] [label] [otherData] | server | Make a [player] under the a specific [job] with a [label] |
+
+> [label] is the name of the job that the player will see, and is set inside the drp_jobcore config.lua file
+
+**example**: 
+```lua
+local job = "UNEMPLOYED"
+local jobLabel = JobsCoreConfig.StaticJobLabels[job]
+exports['drp_jobcore']:SetPlayerJob(source, job, jobLabel, false)
+```
+
+## drp_LegacyFuel
+
+### GetFuel
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_LegacyFuel | [vehicle] | client | Return the amount of fuel inside a [vehicle] |
+
+**example**: 
+```lua
+local playerPed=  PlayerPedId()
+local vehicle = GetVehiclePedIsIn(playerPed, false)
+local fuel_level = exports["drp_LegacyFuel"]:GetFuel(vehicle)
+TriggerClientEvent("chatMessage", source, tostring("^2Your Car fuel level is: ^1"..fuel_level))
+```
+
+### SetFuel
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_LegacyFuel | [vehicle] [fuel] | client | Set the amount of [fuel] inside a [vehicle] |
+
+**example**: 
+```lua
+local playerPed=  PlayerPedId()
+local vehicle = GetVehiclePedIsIn(playerPed, false)
+exports["drp_LegacyFuel"]:SetFuel(vehicle, 100)
+```
+
+## drp_progressBars
+
+### startUI
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_progressBars | [time] [text] | client | Show a progressbar with the specified [time] and [text] |
+
+**example**: 
+```lua
+exports['drp_progressBars']:startUI(10000, "I am a text")
+```
