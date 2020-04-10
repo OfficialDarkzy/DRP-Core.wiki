@@ -1,37 +1,37 @@
 
-# Exports Functions
+# Export Functions
 
-Folowing you will find all the exported functions, and their description, that are currently in use inside the DRP-Framework. For better looking they are in alphabetical order by DRP-scripts.
+Following you will find all the exported functions, and their descriptions, that are currently in use inside the DRP-Framework. For better looking they are in alphabetical order by DRP-scripts.
 
 | DRP script| Arguments | Export type | Description |
 | :---: | :---: | :---: |:--- |
-| Where the function is | Argument(s) it needs | If server or client sided | Brief description about the function |
+| Where the function is | Argument(s) it needs | If server or client sided | Brief description of the function |
 
 ## Contents
 
-- [externalSQL](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#externalsql)
-	- AsyncQUery
-	- AsyncQueryCallback
-- [drp_core](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_core)
-	- DoesRankHavePerms
-	- drawText
-	- DrawText3Ds
-	- GetPlayerData
-- [drp_death](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_death)
-	- isPedDead
-- [drp_id](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_id)
-	- GetCharacterData
-	- GetCharacterName
-	- SpawnedInAndLoaded
-- [drp_jobcore](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_jobcore)
-	-	DoesJobExist
-	-	GetPlayerJob
-	-	SetPlayerJob
-- [drp_LegacyFuel](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_legacyfuel)
-	- GetFuel
-	- SetFuel
-- [drp_progressBars](https://github.com/OfficialDarkzy/DRP-Core/wiki/Exports-Functions#drp_progressbars)
-	- startUI
+- [externalSQL](https://github.com/OfficialDarkzy/DRP-Core/wiki/Export-Functions#externalsql)
+    - AsyncQuery
+    - AsyncQueryCallback
+- [drp_core](https://github.com/OfficialDarkzy/DRP-Core/wiki/Export-Functions#drp_core)
+    - DoesRankHavePerms
+    - drawText
+    - DrawText3Ds
+    - GetPlayerData
+- [drp_death](https://github.com/OfficialDarkzy/DRP-Core/wiki/Export-Functions#drp_death)
+    - isPedDead
+- [drp_id](https://github.com/OfficialDarkzy/DRP-Core/wiki/Export-Functions#drp_id)
+    - GetCharacterData
+    - GetCharacterName
+    - SpawnedInAndLoaded
+- [drp_jobcore](https://github.com/OfficialDarkzy/DRP-Core/wiki/Export-Functions#drp_jobcore)
+    -    DoesJobExist
+    -    GetPlayerJob
+    -    RequestJobChange
+- [drp_LegacyFuel](https://github.com/OfficialDarkzy/DRP-Core/wiki/Export-Functions#drp_legacyfuel)
+    - GetFuel
+    - SetFuel
+- [drp_progressBars](https://github.com/OfficialDarkzy/DRP-Core/wiki/Export-Functions#drp_progressbars)
+    - startUI
 
 ## externalSQL
 
@@ -43,12 +43,10 @@ Folowing you will find all the exported functions, and their description, that a
 
 **example**: 
 ```lua
-exports["externalsql"]:AsyncQuery({
-	query = "UPDATE `users` SET `name`=:name WHERE `id` = :id",
-	data = { id = 1, name = "John Doe" }
-}, function(characters)
-	*a function*
-end)
+exports['externalsql']:AsyncQuery({
+    query = "UPDATE `users` SET `name`=:name WHERE `id` = :id",
+    data = { id = 1, name = "John Doe" }
+})
 ```
 
 ### AsyncQueryCallback
@@ -59,11 +57,11 @@ end)
 
 **example**: 
 ```lua
-exports["externalsql"]:AsyncQueryCallback({
-	query = "SELECT * FROM `characters` WHERE `playerid` = :playerid",
-	data = { playerid = 1 }
+exports['externalsql']:AsyncQueryCallback({
+    query = "SELECT * FROM `characters` WHERE `playerid` = :playerid",
+    data = { playerid = 1 }
 }, function(characters)
-	*a function*
+    *a function*
 end)
 ```
 
@@ -81,7 +79,7 @@ end)
 ```lua
 local player =  GetPlayerData(source)
 if exports['drp_core']:DoesRankHavePerms(player.rank, perm) then
-	*do something*
+    *do something*
 end
 ```
 
@@ -104,7 +102,7 @@ exports['drp_core']:drawText("This is a message", 0, 0)
 
 **example**: 
 ```lua
-local coords =  GetEntityCoords(GetPlayerPed(pid), false)
+local coords =  GetEntityCoords(GetPlayerPed(source), false)
 exports['drp_core']:DrawText3Ds(coords['x'], coords['y'], coords['z'] + 0.5, "This is a message")
 ```
 
@@ -131,7 +129,7 @@ TriggerClientEvent("chatMessage", source, tostring("^2Your Permission Rank is: ^
 **example**: 
 ```lua
 if not exports['drp_death']:isPedDead() then
-	*do something*
+    *do something*
 end
 ```
 
@@ -145,7 +143,7 @@ end
 
 **example**: 
 ```lua
-local character = exports["drp_id"]:GetCharacterData(source)
+local character = exports['drp_id']:GetCharacterData(source)
 TriggerClientEvent("chatMessage", source, tostring("^2Your Character ID is: ^1"..character.charid))
 ```
 
@@ -157,7 +155,7 @@ TriggerClientEvent("chatMessage", source, tostring("^2Your Character ID is: ^1".
 
 **example**: 
 ```lua
-local name = exports["drp_id"]:GetCharacterName(source)
+local name = exports['drp_id']:GetCharacterName(source)
 TriggerClientEvent("chatMessage", source, tostring("^2Your Character name is: ^1"..name))
 ```
 
@@ -170,7 +168,7 @@ TriggerClientEvent("chatMessage", source, tostring("^2Your Character name is: ^1
 **example**: 
 ```lua
 if exports['drp_id']:SpawnedInAndLoaded() then
-	*do something*
+    *do something*
 end
 ```
 
@@ -187,7 +185,7 @@ end
 **example**: 
 ```lua
 if exports['drp_jobcore']:DoesJobExist("UNEMPLOYED") then
-	*do something*
+    *do something*
 end
 ```
 
@@ -203,13 +201,13 @@ local job = exports['drp_jobcore']:GetPlayerJob(source)
 TriggerClientEvent("chatMessage", source, tostring("^2Your current Job is: ^1"..job.jobLabel))
 ```
 
-### SetPlayerJob
+### RequestJobChange
 
 | DRP script| Arguments | Export type | Description |
 | :---: | :---: | :---: |:--- |
-| drp_jobcore | [player] [job] [label] [otherData] | server | Make a [player] under the a specific [job] with a [label] |
+| drp_jobcore | [source] [job] [label] [otherData] | server | Make a player [source] under the a specific [job] with a [label] |
 
-> [label] is the name of the job that the player will see, and is set inside the drp_jobcore config.lua file
+> [label] is the name of the job that the player will see and is set inside the drp_jobcore config.lua file
 
 **example**: 
 ```lua
@@ -230,7 +228,7 @@ exports['drp_jobcore']:SetPlayerJob(source, job, jobLabel, false)
 ```lua
 local playerPed=  PlayerPedId()
 local vehicle = GetVehiclePedIsIn(playerPed, false)
-local fuel_level = exports["drp_LegacyFuel"]:GetFuel(vehicle)
+local fuel_level = exports['drp_LegacyFuel']:GetFuel(vehicle)
 TriggerClientEvent("chatMessage", source, tostring("^2Your Car fuel level is: ^1"..fuel_level))
 ```
 
@@ -244,7 +242,7 @@ TriggerClientEvent("chatMessage", source, tostring("^2Your Car fuel level is: ^1
 ```lua
 local playerPed=  PlayerPedId()
 local vehicle = GetVehiclePedIsIn(playerPed, false)
-exports["drp_LegacyFuel"]:SetFuel(vehicle, 100)
+exports['drp_LegacyFuel']:SetFuel(vehicle, 100)
 ```
 
 ## drp_progressBars
