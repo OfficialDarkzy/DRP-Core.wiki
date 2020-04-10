@@ -213,7 +213,7 @@ TriggerClientEvent("chatMessage", source, tostring("^2Your current Job is: ^1"..
 ```lua
 local job = "UNEMPLOYED"
 local jobLabel = JobsCoreConfig.StaticJobLabels[job]
-exports['drp_jobcore']:SetPlayerJob(source, job, jobLabel, false)
+exports['drp_jobcore']:RequestJobChange(source, job, jobLabel, false)
 ```
 
 ## drp_LegacyFuel
