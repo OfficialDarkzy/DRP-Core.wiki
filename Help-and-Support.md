@@ -22,7 +22,7 @@ Be sure there is the **fxmanifest.lua** inside the DatabaseAPI folder with the f
 
 ### My character is not created when I press create
 
-Put **license**, **paycheck** and **phone_number** columns to **Default Null** inside your database.
+Put **license** and **phonenumber** columns to **Default Null** inside your database.
 
 ### I have a "No such export DBAsyncQuery in resource externalSQL" error
 
