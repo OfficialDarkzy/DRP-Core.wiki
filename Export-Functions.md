@@ -16,6 +16,8 @@ Following you will find all the exported functions, and their descriptions, that
     - DoesRankHavePerms
     - drawText
     - DrawText3Ds
+	- GetClosestPlayer
+	- GetPlayers
     - GetPlayerData
 - [drp_death](https://github.com/OfficialDarkzy/DRP-Core/wiki/Export-Functions#drp_death)
     - isPedDead
@@ -104,6 +106,32 @@ exports['drp_core']:drawText("This is a message", 0, 0)
 ```lua
 local coords =  GetEntityCoords(GetPlayerPed(source), false)
 exports['drp_core']:DrawText3Ds(coords['x'], coords['y'], coords['z'] + 0.5, "This is a message")
+```
+
+### GetClosestPlayer
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_core | none | client | Return the closest player and its position |
+
+**example**: 
+```lua
+local player, distance = exports['drp_core']:GetClosestPlayer()
+TriggerClientEvent("chatMessage", source, tostring("^2The closest player is: ^1"..player.name.." at a distance of "..distance))
+```
+
+### GetPlayers
+
+| DRP script| Arguments | Export type | Description |
+| :---: | :---: | :---: |:--- |
+| drp_core | none | client | Return tan array of the active player |
+
+**example**: 
+```lua
+local players = exports['drp_core']:GetPlayers()
+for each _, player in ipairs(players) do
+	TriggerClientEvent("chatMessage", source, tostring("^2The name of the player is: ^1"..player.name))
+end
 ```
 
 ### GetPlayerData
@@ -213,7 +241,7 @@ TriggerClientEvent("chatMessage", source, tostring("^2Your current Job is: ^1"..
 ```lua
 local job = "UNEMPLOYED"
 local jobLabel = JobsCoreConfig.StaticJobLabels[job]
-exports['drp_jobcore']:RequestJobChange(source, job, jobLabel, false)
+exports['drp_jobcore']:SetPlayerJob(source, job, jobLabel, false)
 ```
 
 ## drp_LegacyFuel
