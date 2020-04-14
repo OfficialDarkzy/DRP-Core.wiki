@@ -4,7 +4,7 @@ Welcome to the official documentation for **DRP Framework**.
 
 > DRP-Core: [https://github.com/OfficialDarkzy/DRP-Core](https://github.com/OfficialDarkzy/DRP-Core)
 
-> DRP-Addons: [https://github.com/OfficialDarkzy/DRP-ID](https://github.com/OfficialDarkzy/DRP-ID)
+> DRP-ID: [https://github.com/OfficialDarkzy/DRP-ID](https://github.com/OfficialDarkzy/DRP-ID)
 
 ## About
 
