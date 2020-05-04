@@ -25,19 +25,20 @@ In order to use a command you need to be inside the chat (**T** key) and have th
 | heal | none | - | /heal | Heal yourself | admin | drp_core |
 | tp | [x] [y] [z] | - | /tp 100 -100 80 | Teleport yourself to the specified [x] [y] [z] coords | admin | drp_core |
 | tpm | none | - | /tpm | Teleport yourself to the specified waypoint | admin | drp_core |
+| revive| none | - | /revive | Teleport yourself to the specified waypoint | admin | drp_core |
 
 ### Car commands
 
 | Command | Arguments type | Arguments | Example | Description | Rank | DRP script |
 | ----------- | --- | --- | -------------------------------- | --- | --- | --- |
-| car | [vehicule] | - | /car zentorno | Teleport a [vehicule] in front of you | superadmin | drp_core |
-| dv | none | - | /dv | Delete the closest vehicule | superadmin | drp_core |
-| engine | none | - | /engine | Start/stop the engine of the vehicule you are currently in | all | drp_garage |
-| fix | none | - | /fix | Fix the vehicule you are in | superadmin | drp_core |
+| car | [vehicle] | - | /car zentorno | Teleport a [vehicle] in front of you | superadmin | drp_core |
+| dv | none | - | /dv | Delete the closest vehicle| superadmin | drp_core |
+| engine | none | - | /engine | Start/stop the engine of the vehicle you are currently in | all | drp_garage |
+| fix | none | - | /fix | Fix the vehicle you are in | superadmin | drp_core |
 | impound | [impound ID] | [1: Centrum; 2: Sandy Shores; 3: Paleto Bay] | /impound 1 | Impound the nearest vehicule to the specified [impound ID] garage | all | drp_garage |
-| garage | none | - | /garage | Show all your registered vehicule, either inside a garage or not | all | drp_garage |
-| hood | none | - | /hood | Open/close the hood of the vehicule you are currently in | all | drp_garage |
-| trunk | none | - | /trunk | Open/close the trunk of the vehicule you are currently in | all | drp_garage |
+| garage | none | - | /garage | Show all your registered vehicle, either inside a garage or not | all | drp_garage |
+| hood | none | - | /hood | Open/close the hood of the vehicle you are currently in | all | drp_garage |
+| trunk | none | - | /trunk | Open/close the trunk of the vehicle you are currently in | all | drp_garage |
 
 ### Chat commands
 
