@@ -1,6 +1,6 @@
 
 
-# Events - Server
+# Server Events
 
 Following you will find all the server-side events, and their description, that are currently in use inside the DRP-Framework. For better looking they are in alphabetical order by DRP-scripts.
 
@@ -12,30 +12,30 @@ Following you will find all the server-side events, and their description, that 
 
 ## Contents
 
-- [drp_bank](https://github.com/OfficialDarkzy/DRP-Core/wiki/Events---Server#drp_bank)
+- [drp_bank](https://github.com/OfficialDarkzy/DRP-Core/wiki/Server-Events#drp_bank)
     - DRP_Bank:DepositMoney
     - DRP_Bank:LaunderMoney
     - DRP_Bank:RequestATMInfo
     - DRP_Bank:WithdrawMoney
-- [drp_clothing](https://github.com/OfficialDarkzy/DRP-Core/wiki/Events---Server#drp_clothing)
+- [drp_clothing](https://github.com/OfficialDarkzy/DRP-Core/wiki/Server-Events#drp_clothing)
     - clothes:save
     - DRP_Clothing:FirstSpawn
     - DRP_Clothing:RestartClothing
     - DRP_Clothing:SaveModel
-- [drp_core](https://github.com/OfficialDarkzy/DRP-Core/wiki/Events---Server#drp_core)
+- [drp_core](https://github.com/OfficialDarkzy/DRP-Core/wiki/Server-Events#drp_core)
     - DRP_Core:AddPlayerToTable
     - DRP_Core:BanPlayer
     - DRP_Core:ConnectionSetWeather
     - DRP_Core:KickPlayer
     - DRP_Core:SendMessage
     - DRP_TimeSync:ConnectionSetTime
-- [drp_death](https://github.com/OfficialDarkzy/DRP-Core/wiki/Events---Server#drp_death)
+- [drp_death](https://github.com/OfficialDarkzy/DRP-Core/wiki/Server-Events#drp_death)
     - DRP_Core:TriggerDeathStart
     - DRP_Bank:DropOnDeath
     - DRP_Bank:PickupDroppedCash
     - DRP_Death:GetDeathStatus
     - DRP_Death:Revived
- - [drp_garage](https://github.com/OfficialDarkzy/DRP-Core/wiki/Events---Server#drp_garage)
+ - [drp_garage](https://github.com/OfficialDarkzy/DRP-Core/wiki/Server-Events#drp_garage)
     - DRP_Auction:AddVehicleToAuction
     - DRP_Auction:CheckOwnership
     - DRP_Auction:GetVehicleList
@@ -53,7 +53,7 @@ Following you will find all the server-side events, and their description, that 
     - DRP_Garages:StateChanger
     - DRP_Garages:UpdateVehicle
     - DRP_Garages:UpdateVehicleFuel
- - [drp_id](https://github.com/OfficialDarkzy/DRP-Core/wiki/Events---Server#drp_id)
+ - [drp_id](https://github.com/OfficialDarkzy/DRP-Core/wiki/Server-Events#drp_id)
     - DRP_ID:CreateCharacter
     - DRP_ID:DeleteCharacter
     - DRP_ID:Disconnect
@@ -61,15 +61,15 @@ Following you will find all the server-side events, and their description, that 
     - DRP_ID:RequestOpenMenu
     - DRP_ID:SaveCharacterLocation
     - DRP_ID:SelectCharacter
-- [drp_jobcore](https://github.com/OfficialDarkzy/DRP-Core/wiki/Events---Server#drp_jobcore)
+- [drp_jobcore](https://github.com/OfficialDarkzy/DRP-Core/wiki/Server-Events#drp_jobcore)
     - DRP_JobCore:Salary
     - DRP_JobCore:StartUp
-- [drp_LegacyFuel](https://github.com/OfficialDarkzy/DRP-Core/wiki/Events---Server#drp_legacyfuel)
+- [drp_LegacyFuel](https://github.com/OfficialDarkzy/DRP-Core/wiki/Server-Events#drp_legacyfuel)
     - fuel:pay
     - fuel:petrolcanpay
-- [drp_soda](https://github.com/OfficialDarkzy/DRP-Core/wiki/Events---Server#drp_soda)
+- [drp_soda](https://github.com/OfficialDarkzy/DRP-Core/wiki/Server-Events#drp_soda)
     - DRP_Soda:checkAccounts
-- [drp_tattoos](https://github.com/OfficialDarkzy/DRP-Core/wiki/Events---Server#drp_tattoos)
+- [drp_tattoos](https://github.com/OfficialDarkzy/DRP-Core/wiki/Server-Events#drp_tattoos)
     - DRP_Tattoos:GetTattoos
     - DRP_Tattoos:PutClothesBackOn
     - DRP_Tattoos:SaveTattoos
@@ -362,6 +362,17 @@ TriggerServerEvent("DRP_Auction:Purchase")
 **example**: 
 ```lua
 TriggerServerEvent("DRP_Auction:PurchaseChecker", 1000000)
+```
+
+### DRP_CarWash:CheckMoney
+
+| DRP script| Arguments | Description |
+| :---: | :---: | :--- |
+| drp_garage | [cost] | Check if the character has enougth money to pay carwash [cost] |
+
+**example**: 
+```lua
+TriggerServerEvent("DRP_CarWash:CheckMoney", 10)
 ```
 
 ### DRP_Garages:CheckVehicleOwner
