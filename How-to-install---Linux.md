@@ -151,8 +151,6 @@ Manually
 
 - Import the **core.sql** to your database, either by using the import function from PHPmyAdmin or any other Database Tool of your choice.
 
-![server.cgf](https://i.ibb.co/YLN3VWM/config-cfg-1.png)
-
 **2. Install DRP-ID scripts**
 
 **Get the scripts**
