@@ -150,7 +150,6 @@ Manually
 **Configuration**
 
 - Import the **core.sql** to your database, either by using the import function from PHPmyAdmin or any other Database Tool of your choice.
-- Change your **server.cfg** accordingly with all the resources you added in the previous step and comment the `ensure fivem` line. It should look like this:
 
 ![server.cgf](https://i.ibb.co/YLN3VWM/config-cfg-1.png)
 
